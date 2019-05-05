@@ -10,5 +10,5 @@ Gen a bundle of cards:
 
 Get user's available cards:
 
-`curl 'localhost:8080/users/<user_id>/available_cards'`
+`curl 'localhost:8080/superheroes/users/<user_id>/available_cards'`
 
