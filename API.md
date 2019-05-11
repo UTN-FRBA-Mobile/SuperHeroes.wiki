@@ -2,7 +2,7 @@
 
 **Create an user:**
 
-`curl -H "Content-Type: application/json" -X POST -d '{"nickname":<nickname>}' http://localhost:8080/superheroes/users`
+`curl -H "Content-Type: application/json" -X POST -d '{"nickname":<nickname>}' 'http://localhost:8080/superheroes/users'`
 
 **Get a bundle of cards:**
 
@@ -14,7 +14,7 @@
 
 **Create a team for user:**
 
-`curl -H "Content-Type: application/json" -X POST -d '{"superheroes":[<superhero_id>...]}' localhost:8080/superheroes/users/<user_id>/team'`
+`curl -H "Content-Type: application/json" -X POST -d '{"superheroes":[<superhero_id>...]}' 'localhost:8080/superheroes/users/<user_id>/team'`
 
 **Get a team:**
 
