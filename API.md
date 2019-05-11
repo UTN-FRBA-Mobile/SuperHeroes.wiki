@@ -12,3 +12,9 @@ Get user's available cards:
 
 `curl 'localhost:8080/superheroes/users/<user_id>/available_cards'`
 
+Start a fight: 
+
+First at all you need to create 2 users with their corresponding teams.
+
+`curl -H "Content-Type: application/json" -X POST -d '{"user_id": <user_id>, "geolocation": {"latitude":<latitude>, "amplitude": <amplitude>}, "timestamp": <timestamp>}' localhost:8080/superheroes/fight`
+
