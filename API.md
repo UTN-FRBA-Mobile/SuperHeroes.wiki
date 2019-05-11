@@ -24,5 +24,5 @@
 
 First at all you need to create 2 users with their corresponding teams.
 
-`curl -H "Content-Type: application/json" -X POST -d '{"user_id": <user_id>, "geolocation": {"latitude":<latitude>, "amplitude": <amplitude>}, "timestamp": <timestamp>}' localhost:8080/superheroes/fight`
+`curl -H "Content-Type: application/json" -X POST -d '{"user_id": <user_id>, "geolocation": {"latitude":<latitude>, "amplitude": <amplitude>}, "timestamp": <timestamp>}' 'localhost:8080/superheroes/fight'`
 
